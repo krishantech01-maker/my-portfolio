@@ -155,9 +155,20 @@ a{color:var(--accent-text)}
 .form-error{color:#dc2626;font-weight:600;font-size:.92rem}
 .contact-side{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.8rem}
 .contact-side h3{margin-bottom:1rem}
-.contact-list{list-style:none;display:grid;gap:1rem}
-.contact-list li{display:flex;flex-direction:column;word-break:break-word}
-.contact-list strong{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-text)}
+.contact-list{list-style:none;display:grid;gap:.7rem}
+.contact-item{display:flex;align-items:center;gap:.9rem;padding:.7rem .85rem;border:1px solid var(--border);border-radius:14px;background:var(--bg);color:var(--text);text-decoration:none;transition:transform .15s,border-color .2s,box-shadow .2s}
+.contact-item:hover{transform:translateY(-2px);border-color:var(--accent);box-shadow:0 10px 24px rgba(20,26,46,.12)}
+.contact-icon{width:44px;height:44px;flex:none;display:grid;place-items:center;border-radius:12px;color:#fff}
+.icon-email{background:linear-gradient(135deg,#ea4335,#d93025)}
+.icon-location{background:linear-gradient(135deg,#34a853,#188038)}
+.icon-github{background:#24292f}
+.icon-linkedin{background:#0a66c2}
+.icon-instagram{background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5)}
+.contact-meta{display:flex;flex-direction:column;min-width:0;line-height:1.4}
+.contact-meta strong{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-text)}
+.contact-meta span{font-weight:500;overflow-wrap:anywhere}
+.contact-arrow{margin-left:auto;flex:none;color:var(--muted);font-weight:700;transition:transform .15s,color .2s}
+.contact-item:hover .contact-arrow{transform:translate(2px,-2px);color:var(--accent-text)}
 
 /* Footer */
 .site-footer{background:var(--bg-alt);border-top:1px solid var(--border);padding:2.2rem 0}
