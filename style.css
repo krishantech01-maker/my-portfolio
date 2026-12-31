@@ -125,6 +125,9 @@ a{color:var(--accent-text)}
 .cert-org{color:var(--muted);font-size:.92rem}
 .cert-date{color:var(--muted);font-size:.9rem;margin:.4rem 0 1.2rem}
 .cert-card .btn{margin-top:auto;align-self:flex-start}
+.cert-photo-link{display:block;margin:-.4rem -.4rem 1rem;border-radius:12px;overflow:hidden;border:1px solid var(--border)}
+.cert-photo{display:block;width:100%;height:auto;aspect-ratio:1.414/1;object-fit:cover;transition:transform .25s}
+.cert-photo-link:hover .cert-photo{transform:scale(1.03)}
 
 /* Projects */
 .projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
